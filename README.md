@@ -1,6 +1,6 @@
 ## me
-i'll make this look pretty later. i hide whoever i want. if you're hidden, its either because i thought you had bad vibes or are in proship/profic/darkfic/whatever circles/
-/
+i'll make this look pretty later. i hide whoever i want. if you're hidden, its either because i thought you had bad vibes or are in proship/profic/darkfic/whatever circles  
+  
 i'm bad at socializing, so if you interact i may respond kind of weird. nothing personal, i promise!!!!!!!
 
 <!--
